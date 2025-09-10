@@ -1,0 +1,44 @@
+.container {
+  display: flex;
+  flex-direction: row;
+}
+
+.sidebar {
+  margin: 1em;
+  font-family: "Montserrat";
+  font-style: normal;
+  font-weight: 700;
+  text-align: center;
+  color: #5e554d;
+}
+
+.like {
+  display: flex;
+  flex-direction: column;
+}
+
+.postContainer {
+  margin: 3% auto auto auto;
+  background-color: white;
+  border-radius: 20px;
+  min-height: 50vh;
+  width: 31vw;
+  padding: 5px;
+}
+
+.content {
+  border-radius: 20px;
+  border: 3px solid #442302;
+  padding: 3.5%;
+  font-family: "Montserrat";
+  font-style: normal;
+  font-weight: 700;
+  min-height: 45vh;
+}
+
+.text {
+  margin-top: 0;
+  font-family: "Indie Flower";
+  font-style: normal;
+  font-weight: 400;
+}

@@ -1,0 +1,15 @@
+.followingButton {
+  background: #ffffff;
+  border-radius: 20px;
+  border: none;
+
+  font-family: "Montserrat";
+  font-style: normal;
+  font-weight: 700;
+  font-size: 1.6em;
+  line-height: 1.7em;
+  color: #442302;
+
+  padding: 0.1em 1em 0.1em 1em;
+  margin: 1em;
+}

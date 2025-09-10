@@ -1,0 +1,12 @@
+.heading {
+  font-family: "Montserrat";
+  font-style: normal;
+  font-weight: 700;
+  text-align: center;
+  color: #442302;
+  border-bottom: 3px solid #442302;
+}
+
+.container {
+  display: flex;
+}

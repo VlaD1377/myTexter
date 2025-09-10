@@ -1,0 +1,15 @@
+.button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: #6b4219;
+  border-radius: 10px;
+  border: none;
+  padding: 0.5em;
+
+  font-family: "Montserrat";
+  font-style: normal;
+  font-weight: 500;
+  color: #ffffff;
+}

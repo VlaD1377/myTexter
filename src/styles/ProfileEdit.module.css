@@ -1,0 +1,110 @@
+.container {
+  margin: 5% auto auto auto;
+  background-color: white;
+  border-radius: 10px;
+  border: 3px solid #442302;
+  height: fit-content;
+  width: 50vw;
+  padding: 5px;
+  display: flex;
+}
+
+.form {
+  background-color: white;
+  height: fit-content;
+  padding: 3.5%;
+  font-family: "Montserrat", sans-serif;
+  font-size: 1.25em;
+  font-weight: bold;
+}
+
+.heading {
+  font-family: "Montserrat";
+  font-style: normal;
+  font-weight: 700;
+  text-align: center;
+  color: #442302;
+  border-bottom: 3px solid #442302;
+}
+
+.label {
+  font-size: 1.6em;
+  text-align: center;
+  border-bottom: 3px solid #442302;
+  margin: 0;
+  padding: 0.5em 0.5em 0.5em 0;
+  border: none;
+}
+
+.input {
+  border-radius: 10px;
+  box-sizing: border-box;
+  font-size: 1em;
+  height: 4.6vh;
+  width: 100%;
+  outline: 0;
+  padding: 0.4vh 1vw 0;
+  border: 0.5px solid black;
+}
+
+.submit {
+  background-color: #6b4219;
+  border-radius: 10px;
+  border: 0;
+  box-sizing: border-box;
+  color: white;
+  cursor: pointer;
+  height: 5.6vh;
+  width: 36%;
+  margin-top: 3vh;
+  margin-left: 32%;
+  outline: 0;
+  font-family: "Montserrat", sans-serif;
+  font-size: 1em;
+  text-align: center;
+  font-weight: 500;
+}
+
+.ahaa {
+  font-size: 1em;
+  text-align: center;
+  margin-bottom: 0;
+  font-family: "Montserrat", sans-serif;
+  font-size: 1em;
+  font-weight: 500;
+}
+
+.ref {
+  display: block;
+  color: red;
+  font-family: "Montserrat", sans-serif;
+  font-size: 1em;
+  text-align: center;
+  font-weight: 500;
+}
+
+.buttons {
+  width: 100%;
+  display: flex;
+  gap: 10%;
+  justify-content: space-between;
+  margin: 1em 1em 1em 0;
+}
+
+.buttons button {
+  font-family: "Montserrat";
+  font-style: normal;
+  font-weight: 500;
+  width: 40%;
+  flex-grow: 1;
+}
+
+.userIcon {
+  width: 100%;
+}
+
+.user {
+  width: 150%;
+  display: flex;
+  flex-direction: column;
+}

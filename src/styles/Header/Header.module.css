@@ -1,0 +1,18 @@
+.header {
+  font-family: "Montserrat", sans-serif;
+  font-style: normal;
+  font-weight: 700;
+  width: 100vw;
+  height: 10vh;
+  background-color: hsl(30, 94%, 14%);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.user {
+  width: 20%;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}

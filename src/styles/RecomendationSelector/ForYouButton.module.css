@@ -1,0 +1,15 @@
+.forYou {
+  background: #442302;
+  border-radius: 20px;
+  border: none;
+
+  font-family: "Montserrat";
+  font-style: normal;
+  font-weight: 700;
+  font-size: 1.6em;
+  line-height: 1.7em;
+  color: #fff4d7;
+
+  padding: 0.1em 1em 0.1em 1em;
+  margin: 1em;
+}

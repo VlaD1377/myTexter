@@ -1,0 +1,38 @@
+.post {
+  background: #ffffff;
+  border-radius: 10px;
+  border: 3px solid #442302;
+
+  margin: 2%;
+  padding: 1em;
+}
+
+.title {
+  font-family: "Montserrat";
+  font-style: normal;
+  font-weight: 700;
+  text-align: center;
+  color: #2c2929;
+  margin-bottom: 0;
+  padding-bottom: 0;
+}
+
+.text {
+  margin-top: 0;
+  font-family: "Indie Flower";
+  font-style: normal;
+  font-weight: 400;
+}
+
+.buttons {
+  width: 100%;
+  display: flex;
+  gap: 10%;
+  justify-content: space-between;
+  margin: 1em 1em 1em 0;
+}
+
+.buttons button {
+  width: 40%;
+  flex-grow: 1;
+}

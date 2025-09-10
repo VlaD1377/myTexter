@@ -1,0 +1,20 @@
+.commentSection {
+  margin-top: 5%;
+  font-family: "Indie Flower", cursive;
+  width: 20vw;
+  background-color: #9f8a74;
+  border-radius: 20px;
+
+  display: flex;
+  align-items: stretch;
+  flex-direction: column;
+}
+
+.commentSection h2 {
+  background: #fcf9f0;
+  border-radius: 100px;
+  color: #2c2929;
+  font-weight: 400;
+  text-align: center;
+  margin: 1em;
+}

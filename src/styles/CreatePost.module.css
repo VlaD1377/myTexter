@@ -1,0 +1,50 @@
+.createPost {
+  margin: auto;
+  margin-top: 50px;
+  background-color: white;
+  border-radius: 20px;
+  border: 3px solid #442302;
+  width: 50vw;
+  height: 70vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.createPost img {
+  margin: 1em 1em -0.4em 1em;
+}
+
+.createPost textarea {
+  margin-left: 5%;
+  width: 90%;
+  height: 50vh;
+  font-family: "Montserrat";
+  font-style: normal;
+  font-weight: 500;
+  font-size: 2em;
+  color: #a8a3a3;
+  background-image: -webkit-linear-gradient(
+    top,
+    transparent,
+    transparent 49px,
+    #a8a3a3 0
+  );
+  background-size: 100% 50px;
+  border: none;
+  resize: none;
+  overflow: hidden;
+}
+
+.createPostDown {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+}
+
+.createPostDown button {
+  border-radius: 20px;
+  color: white;
+  background-color: #9f8a74;
+  height: 40px;
+  width: 150px;
+}

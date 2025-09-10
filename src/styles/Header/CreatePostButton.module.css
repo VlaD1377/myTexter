@@ -1,0 +1,16 @@
+.createPostButton {
+  font-weight: inherit;
+  font-size: 1.1em;
+  line-height: 1.2em;
+
+  height: 50%;
+  color: #a69999;
+
+  background: #fcf9f0;
+  border: none;
+  border-radius: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 1em;
+}
